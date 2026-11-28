@@ -1,0 +1,25 @@
+Build the make.fun news-image entry for the 27 Nov 2026 edition.
+
+Research (the 50 verified stories — the only source of facts and numbers):
+a research file covering Friday 27 November 2026 (UTC), verified against
+live wires (Reuters, AP, AFP, BBC, Xinhua, ONS, UEFA, MotoGP, CNBC). Every
+number, claim and headline in the image must come from that research;
+unverified claims are dropped, never filled in with invented numbers.
+
+Layout (winner spec from dissecting the live top-10 leaderboards):
+code-render a 1024x1024 newspaper front page with Python PIL — never AI
+image generation. Masthead "Friday 27 November 2026" advertising the
+numbers ("50 stories, 10 regions, 21 fields — Gulf widens, Dow's best week
+since 2022, cyber Friday"), 3 lead stories with detailed drawn scenes and
+a WHY IT MATTERS line each, 12 small illustrated cards, 35 briefs, a region
+strip (10 regions), a field strip (21 fields), IN NUMBERS, a UTC timeline,
+a world map with numbered pins 1-15, a prominent red DATE CHECK box listing
+what was deliberately left out (Thursday's news) and what has not happened
+yet, and a source footer. All 50 stories are from Friday 27 November 2026
+(UTC).
+
+main.ts (Node 22, standard library only) copies entry.png to
+$MAKEFUN_OUTPUT_DIR after validating it is a whole 1024x1024 PNG.
+
+Leons gave Gas for the BUILD only. No GitHub push, no bundle, no submit
+in this step.
